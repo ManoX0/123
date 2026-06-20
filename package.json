@@ -1,0 +1,25 @@
+{
+  "name": "discord-auto-sales-poster",
+  "version": "1.0.0",
+  "description": "نظام عرض تلقائي للمبيعات - Automated Sales Posting System for Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "selfbot",
+    "auto-poster",
+    "sales",
+    "marketing",
+    "automation"
+  ],
+  "author": "ManoX0",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.3.0",
+    "node-cron": "^3.0.3",
+    "uuid": "^9.0.1"
+  }
+}
